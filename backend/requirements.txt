@@ -1,0 +1,16 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+Pillow>=10.1.0
+pydantic>=2.4.2
+pydantic-settings>=2.0.3
+# opendataloader-pdf: fast PDF parsing with XY-Cut++ reading order, bounding boxes, no GPU needed
+opendataloader-pdf>=1.0.0
+# surya-ocr: fallback OCR for scanned PDFs / image files
+surya-ocr>=0.17.1
+pypdfium2>=4.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+rapidfuzz>=3.8.1
+regex>=2024.4.28
